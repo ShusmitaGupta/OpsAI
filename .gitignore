@@ -1,0 +1,23 @@
+#Python virtaul environment
+venv/
+.venv/
+
+#Python cache
+_pycache_/
+*.pyc
+
+#Testing cache
+.pytest_cache/
+
+#Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+#IDE Files
+.vscode/
+.idea/
+
+#Operating System Files
+.DS_Store
+Thumbs.db
