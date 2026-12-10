@@ -1,5 +1,9 @@
 # **OpsAI: AI-Based IT Infrastructure Monitoring and Anomaly Detection**
 
+## Live Application
+https://opsai-shusmita.streamlit.app/
+The application demonstrates AI-based infrastructure anomaly detection using synthetic monitoring data.
+
 ## Project Overview
 
 OpsAI is an Al-based IT infrastructure monitoring and anomaly detection application developed as an MCA (Artificial Intelligence) Semester 3 minor project.
@@ -52,7 +56,7 @@ These results reflect synthetic-data experiments, not production infrastructure 
 ## Installation
 
 Clone the repository:
-git clone https://github.com/YOUR_USERNAME/OpsAI.git
+git clone https://github.com/ShusmitaGupta/OpsAI.git
 
 Navigate to the project:
 cd OpsAI
