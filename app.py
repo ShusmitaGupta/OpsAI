@@ -1,8 +1,4 @@
 import streamlit as st
-
-import sklearn
-st.write("Cloud scikit-learn version:", sklearn.__version__)
-
 import pandas as pd
 import plotly.express as px
 import joblib
